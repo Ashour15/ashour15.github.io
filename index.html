@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Ashour | Senior Software Engineer</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+<style>
+:root{--bg:#fafafa;--card:#fff;--text:#1b1b22;--muted:#5d5d6b;--line:#e3e3ea;--accent:#e91e63;--accent2:#7c4dff;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c0c12;--card:#15151e;--text:#f1f1f6;--muted:#a0a0b2;--line:#262633;--accent:#ff4d8d;--accent2:#9b7bff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c0c12;--card:#15151e;--text:#f1f1f6;--muted:#a0a0b2;--line:#262633;--accent:#ff4d8d;--accent2:#9b7bff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Montserrat,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+nav b{font-size:15px}
+nav div{display:flex;gap:18px;align-items:center;font-size:14px}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--accent)}
+#theme{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:4px 9px;cursor:pointer;font-size:14px}
+.hero{position:relative;overflow:hidden;padding:90px 0 70px}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;z-index:0;animation:float 14s ease-in-out infinite}
+.b1{width:340px;height:340px;background:var(--accent);top:-80px;right:-60px}
+.b2{width:300px;height:300px;background:var(--accent2);bottom:-100px;left:-80px;animation-delay:-6s}
+@keyframes float{50%{transform:translate(30px,-30px) scale(1.1)}}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(34px,7vw,64px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(16px,2.2vw,20px);color:var(--muted);max-width:620px;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px;border:1px solid var(--line);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--accent);color:#fff;border-color:var(--accent)}
+section{padding:60px 0}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin:0 0 26px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.num{font-size:44px;font-weight:700;line-height:1.1;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.card p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.card h3{margin:0 0 6px;font-size:16px}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.track{margin:14px 0}
+.track small{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-bottom:6px}
+.bar{height:14px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--muted)}
+.bar.after i{background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.demo button{margin-top:8px;cursor:pointer;font:inherit}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:24px}
+.job{position:relative;margin-bottom:28px}
+.job:before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.job h3{margin:0;font-size:17px}.job em{color:var(--muted);font-size:13px;font-style:normal}
+.job p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:8px 15px;border:1px solid var(--line);background:var(--card);border-radius:99px;font-size:14px;transition:all .2s}
+.chips span:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+footer{border-top:1px solid var(--line);padding:50px 0 60px;text-align:center}
+footer h2{margin-bottom:10px}
+footer p{color:var(--muted);margin:0 0 22px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.blob{animation:none}html{scroll-behavior:auto}}
+@media (max-width:560px){nav div a.h{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Mohamed Ashour</b><div><a class="h" href="#results">Results</a><a class="h" href="#work">Experience</a><a class="h" href="#contact">Contact</a><button id="theme" aria-label="Toggle theme">◐</button></div></div></nav>
+
+<header class="hero">
+<div class="blob b1"></div><div class="blob b2"></div>
+<div class="wrap">
+<span class="tag">Senior Software Engineer · 8+ years</span>
+<h1>I make apps <span>faster, cheaper</span> and more reliable.</h1>
+<p class="lead">I build web and mobile apps, and fix systems that are slow, buggy, or too expensive to run. Backend, APIs, React, and cloud.</p>
+<div class="btns"><a class="btn p" href="#contact">Let’s talk</a><a class="btn" href="#results">See results</a></div>
+</div>
+</header>
+
+<section id="results"><div class="wrap">
+<h2>Results</h2>
+<div class="grid">
+<div class="card rv"><div class="num"><span class="c" data-to="40">0</span>%</div><p>faster average API response time</p></div>
+<div class="card rv"><div class="num"><span class="c" data-to="30">0</span>%</div><p>lower monthly cloud costs</p></div>
+<div class="card rv"><div class="num"><span class="c" data-to="30">0</span>K+</div><p>active users across 20 K–12 schools</p></div>
+</div>
+<div class="demo rv" style="margin-top:16px">
+<h3 style="margin:0 0 4px">Page load: before vs. after</h3>
+<p style="margin:0;color:var(--muted);font-size:14px">Heavy LMS pages, after query optimization, indexing, and caching.</p>
+<div class="track"><small><span>Before</span><span>3.0 s</span></small><div class="bar"><i id="bf"></i></div></div>
+<div class="track"><small><span>After</span><span>0.6 s</span></small><div class="bar after"><i id="af"></i></div></div>
+<button class="btn" id="run">▶ Replay race</button>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>What I do</h2>
+<div class="grid">
+<div class="card rv"><h3>Web and mobile apps</h3><p>From idea to production, including a mobile app built with React and Supabase.</p></div>
+<div class="card rv"><h3>Backend and APIs</h3><p>Clean, maintainable services and database design.</p></div>
+<div class="card rv"><h3>Performance</h3><p>Slow queries, N+1 problems, and caching, fixed.</p></div>
+<div class="card rv"><h3>Cloud and costs</h3><p>AWS, Docker, Heroku, DigitalOcean, and Supabase, sized to fit the workload.</p></div>
+<div class="card rv"><h3>Debugging</h3><p>Hard production bugs, tracked down, plus monitoring to catch them early.</p></div>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Experience</h2>
+<div class="tl">
+<div class="job rv"><h3>Staff Software Engineer / Engineering Manager · TrianglZ</h3><em>Nov 2019 – Present · Alexandria</em><p>Led backend architecture for a high-traffic learning platform (LMS) serving 20 K–12 schools and 30K+ active users. Cut API response times and cloud costs, resolved critical production issues, and shipped a mobile app with React and Supabase.</p></div>
+<div class="job rv"><h3>Software Engineer · Pharos Solutions</h3><em>May 2018 – Oct 2019 · Alexandria</em><p>Built and maintained applications across multiple projects, including legacy systems, and fixed bugs and performance issues.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Tools</h2>
+<div class="chips"><span>Ruby on Rails</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Angular</span><span>PostgreSQL</span><span>MySQL</span><span>AWS</span><span>Docker</span><span>Supabase</span><span>Heroku</span><span>DigitalOcean</span><span>Git</span></div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Tell me what you’re building or what’s broken, and I’ll tell you how I’d approach it.</p>
+<div class="btns" style="justify-content:center">
+<a class="btn p" href="mailto:mohamedashour1511@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/mohamedmedhatashour" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/ashour15" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div></footer>
+
+<script>
+(function(){
+var root=document.documentElement,btn=document.getElementById("theme");
+try{var t=localStorage.getItem("theme");if(t)root.setAttribute("data-theme",t)}catch(e){}
+btn.onclick=function(){
+var dark=root.getAttribute("data-theme")==="dark"||(!root.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme: dark)").matches);
+var n=dark?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}
+};
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function count(el){var to=+el.dataset.to;if(reduce){el.textContent=to;return}
+var s=performance.now();(function f(n){var p=Math.min((n-s)/1400,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}
+function race(){var b=document.getElementById("bf"),a=document.getElementById("af");
+[b,a].forEach(function(x){x.style.transition="none";x.style.width="0"});
+void b.offsetWidth;
+b.style.transition="width 3s linear";a.style.transition="width .6s linear";
+b.style.width="100%";a.style.width="100%";if(reduce){b.style.transition=a.style.transition="none"}}
+document.getElementById("run").onclick=race;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+e.target.classList.add("on");
+e.target.querySelectorAll(".c").forEach(count);
+if(e.target.classList.contains("demo"))race();
+io.unobserve(e.target)})},{threshold:.25});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
