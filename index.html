@@ -58,6 +58,7 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--acce
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips span{padding:8px 15px;border:1px solid var(--line);background:var(--card);border-radius:99px;font-size:14px;transition:all .2s}
 .chips span:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.card .chips{margin-top:12px;gap:8px}.card .chips span{font-size:13px;padding:5px 12px;background:transparent}
 footer{border-top:1px solid var(--line);padding:50px 0 60px;text-align:center}
 footer h2{margin-bottom:10px}
 footer p{color:var(--muted);margin:0 0 22px}
@@ -116,8 +117,15 @@ footer p{color:var(--muted);margin:0 0 22px}
 </div></section>
 
 <section><div class="wrap">
-<h2>Tools</h2>
-<div class="chips"><span>Ruby on Rails</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Angular</span><span>PostgreSQL</span><span>MySQL</span><span>AWS</span><span>Docker</span><span>Supabase</span><span>Heroku</span><span>DigitalOcean</span><span>Git</span></div>
+<h2>Skills &amp; tools</h2>
+<div class="grid">
+<div class="card rv"><h3>Backend and APIs</h3><div class="chips"><span>Ruby on Rails</span><span>REST APIs</span><span>Background jobs</span><span>Authentication</span><span>Access control</span><span>Node.js</span></div></div>
+<div class="card rv"><h3>Databases</h3><div class="chips"><span>PostgreSQL</span><span>MySQL</span><span>SQL</span><span>Data modeling</span><span>Query optimization</span><span>Indexing</span><span>Elasticsearch</span></div></div>
+<div class="card rv"><h3>Cloud and DevOps</h3><div class="chips"><span>AWS (ECS, RDS, ELB, Batch)</span><span>Docker</span><span>Heroku</span><span>DigitalOcean</span><span>Supabase</span><span>Monitoring and alerting</span><span>Cost optimization</span></div></div>
+<div class="card rv"><h3>Web and mobile</h3><div class="chips"><span>React</span><span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>Mobile apps</span><span>Edge Functions</span></div></div>
+<div class="card rv"><h3>Performance and reliability</h3><div class="chips"><span>Caching</span><span>N+1 query fixes</span><span>Profiling</span><span>Production debugging</span><span>Incident response</span></div></div>
+<div class="card rv"><h3>Ways of working</h3><div class="chips"><span>Git</span><span>AI-assisted development</span><span>System design</span><span>Technical leadership</span><span>Legacy code rescue</span></div></div>
+</div>
 </div></section>
 
 <footer id="contact"><div class="wrap">
